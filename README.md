@@ -7,6 +7,21 @@ written down.
 Built for [nasdigital.co.uk](https://nasdigital.co.uk) as a drop-in artefact: one IIFE, one
 stylesheet, and a demo page.
 
+## Run it locally
+
+Needs Node.js 20 or newer and git.
+
+```bash
+git clone https://github.com/N-Graves/nasdigital-ip-lookup.git
+cd nasdigital-ip-lookup
+npm ci
+npm run demo
+```
+
+Then open http://localhost:4183/demo/ . The demo page is `demo/index.html`, served with the freshly built files from `dist/`.
+
+To use it on your own site, run `npm run build`, copy the contents of `dist/` to your site, and add the markup described under Integration below.
+
 ## The one that makes it different: nobody else is involved
 
 Almost every "what's my IP" page sends your address to a third-party geolocation API — which means
@@ -120,6 +135,16 @@ Never log or store an address. There is no reason to and the page says there isn
 Don't put `data-reveal` on anything the tool writes into: `fx.js` snapshots those once at load, so an
 element injected afterwards stays at `opacity: 0` forever.
 
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Build into `dist/` |
+| `npm run test` | Run the tests |
+| `npm run lint` | Type-check (`tsc --noEmit`) |
+| `npm run smoke` | Build, then run the smoke check against the built output |
+| `npm run demo` | Build, then serve the demo page locally |
+
 ## Testing
 
 ```bash
@@ -136,6 +161,10 @@ and a trace returning a 200 that is HTML (**nothing** rendered, no markup shown,
 ## Built on
 
 [`@nasdigitaluk/withnate-tool-core`](https://github.com/N-Graves/withnate-tool-core) for `mount` and `h`.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change, and [SECURITY.md](SECURITY.md) for reporting a vulnerability privately. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
