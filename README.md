@@ -1,5 +1,7 @@
 # nasdigital-ip-lookup
 
+[![CI](https://github.com/N-Graves/nasdigital-ip-lookup/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/nasdigital-ip-lookup/actions/workflows/ci.yml)
+
 Your public IP address, the country it is registered in, the Cloudflare data centre serving the page,
 and which TLS and HTTP version your connection negotiated. No third-party lookup service, and nothing
 written down.
